@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: shrish-group-api
+    env: python
+    buildCommand: pip install -r pyproject.toml
+    startCommand: gunicorn --bind 0.0.0.0:$PORT main:app
+    healthCheckPath: /api/health
+    envVars:
+      - key: SESSION_SECRET
+        generateValue: true
