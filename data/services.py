@@ -37,38 +37,58 @@ def get_travel_services():
         "division": "ShRish Travels",
         "description": "Your trusted partner for airport transfers, outstation trips, and city rides across Chennai and beyond",
         "motto": "Travel with Comfort and Confidence",
+        "ai_keywords": ["cab booking", "taxi service", "car rental", "airport transfer", "outstation travel", "chennai cabs", "travel booking", "transportation service", "tourist transport", "business travel"],
+        "booking_process": {
+            "methods": ["WhatsApp: +91 88824 51668", "Phone: +91 88824 51668", "Email: shrishtravels1@gmail.com"],
+            "payment_options": ["Cash", "UPI", "Credit/Debit Cards", "Corporate billing"],
+            "booking_confirmation": "Instant confirmation via WhatsApp/SMS",
+            "cancellation_policy": "Free cancellation up to 2 hours before pickup"
+        },
         "services": [
             {
                 "id": "city_tours",
                 "name": "City Tours",
-                "description": "Explore the city with our comfortable rides. Perfect for sightseeing and urban exploration",
-                "features": ["Local guide available", "Flexible timing", "Air-conditioned vehicles", "Professional drivers"],
-                "coverage": "Chennai city limits",
-                "booking_advance": "2 hours minimum"
+                "description": "Explore Chennai with our comfortable rides. Perfect for sightseeing and urban exploration. Professional local guides available.",
+                "features": ["Local guide available", "Flexible timing", "Air-conditioned vehicles", "Professional drivers", "Photo stop assistance", "Cultural site visits"],
+                "coverage": "Chennai city limits including Marina Beach, Kapaleeshwarar Temple, Fort St. George, Government Museum",
+                "booking_advance": "2 hours minimum",
+                "duration": "4-8 hours",
+                "pricing": "₹12/km + waiting charges",
+                "popular_routes": ["Chennai Heritage Tour", "Temple Tour", "Beach Tour", "Shopping Tour"],
+                "ai_responses": "For city tours in Chennai, ShRish Travels offers comfortable AC cabs with professional drivers and optional local guides. Popular tours include heritage sites, temples, beaches, and shopping areas. Book 2 hours in advance."
             },
             {
                 "id": "airport_transfers",
                 "name": "Airport Transfers",
-                "description": "On-time pickup and drop-off to major airports. Let us handle the transportation stress!",
-                "features": ["24/7 availability", "Flight tracking", "Meet & greet service", "Luggage assistance"],
-                "airports_covered": ["Chennai International Airport (MAA)", "Coimbatore Airport", "Madurai Airport"],
-                "booking_advance": "4 hours minimum"
+                "description": "Reliable on-time pickup and drop-off to major airports. Flight tracking ensures we're ready when you land. Meet & greet service available.",
+                "features": ["24/7 availability", "Flight tracking", "Meet & greet service", "Luggage assistance", "Executive vehicles", "Waiting area monitoring"],
+                "airports_covered": ["Chennai International Airport (MAA)", "Coimbatore Airport", "Madurai Airport", "Trichy Airport"],
+                "booking_advance": "4 hours minimum",
+                "pricing": "Chennai city to MAA: ₹800-1200, Free 30min waiting",
+                "service_guarantee": "On-time pickup guarantee or ride is free",
+                "ai_responses": "For airport transfers, ShRish Travels provides 24/7 service to Chennai (MAA), Coimbatore, Madurai, and Trichy airports. Flight tracking ensures timely pickup. Price from Chennai city to airport: ₹800-1200. Book 4 hours in advance."
             },
             {
                 "id": "outstation_trips",
                 "name": "Outstation Trips",
-                "description": "Long-distance travel made easy and stress-free. Comfortable rides for your weekend getaways",
-                "features": ["Multi-day packages", "Experienced drivers", "Route planning", "Emergency support"],
-                "destinations": ["Pondicherry", "Bangalore", "Tirupati", "Kodaikanal", "Ooty", "Coimbatore", "Madurai"],
-                "booking_advance": "24 hours minimum"
+                "description": "Long-distance comfortable travel to popular destinations. Multi-day packages with experienced drivers who know the routes well.",
+                "features": ["Multi-day packages", "Experienced drivers", "Route planning", "Emergency support", "Comfortable vehicles", "Fuel included"],
+                "destinations": ["Pondicherry (3hrs)", "Bangalore (5hrs)", "Tirupati (3hrs)", "Kodaikanal (7hrs)", "Ooty (8hrs)", "Coimbatore (6hrs)", "Madurai (7hrs)", "Rameswaram (9hrs)"],
+                "booking_advance": "24 hours minimum",
+                "pricing": "₹15/km + driver allowance for overnight trips",
+                "package_deals": "Pondicherry weekend package from ₹4,500",
+                "ai_responses": "For outstation trips from Chennai, ShRish Travels offers comfortable rides to Pondicherry (3hrs), Bangalore (5hrs), Tirupati (3hrs), Kodaikanal (7hrs), Ooty (8hrs), and more. ₹15/km pricing with experienced drivers. Multi-day packages available."
             },
             {
                 "id": "corporate",
                 "name": "Corporate Travel Solutions",
-                "description": "Reliable transportation for business needs with professional service",
-                "features": ["Dedicated account manager", "Monthly billing", "GPS tracking", "Professional chauffeurs"],
-                "suitable_for": ["Business meetings", "Client visits", "Employee transportation", "Event transportation"],
-                "booking_advance": "Same day booking available"
+                "description": "Professional transportation for business needs with dedicated account management and monthly billing options.",
+                "features": ["Dedicated account manager", "Monthly billing", "GPS tracking", "Professional chauffeurs", "Executive vehicles", "Invoice support"],
+                "suitable_for": ["Business meetings", "Client visits", "Employee transportation", "Event transportation", "Airport transfers", "Conference transport"],
+                "booking_advance": "Same day booking available",
+                "pricing": "Corporate rates with volume discounts",
+                "additional_services": ["Multiple pickup coordination", "Event logistics", "VIP transport"],
+                "ai_responses": "For corporate travel needs, ShRish Travels provides professional chauffeurs, executive vehicles, GPS tracking, and dedicated account management. Same-day booking available with monthly billing options. Perfect for business meetings and client transportation."
             }
         ],
         "fleet": {
@@ -93,38 +113,57 @@ def get_construction_services():
         "motto": "Building Dreams into Reality",
         "established": "2010",
         "certifications": ["ISO 9001 Certified", "Safety Excellence"],
+        "ai_keywords": ["construction", "building", "architect", "contractor", "house construction", "commercial building", "renovation", "engineering", "best engineer", "construction company", "building contractor", "home construction"],
+        "consultation_process": {
+            "methods": ["Phone: +91 91765 00207", "Email: saravanaperumal0994@gmail.com", "Site visit consultation"],
+            "initial_consultation": "Free site visit and project assessment",
+            "project_timeline": "Detailed timeline provided after site survey",
+            "documentation": "Complete legal documentation support"
+        },
         "services": [
             {
                 "id": "residential",
                 "name": "Residential Construction",
-                "description": "Custom homes, renovations, and residential complexes built to your specifications",
-                "features": ["Custom Design", "Smart Home Integration", "Energy Efficient", "Premium Materials"],
-                "project_types": ["Individual houses", "Apartment complexes", "Villas", "Townhouses"],
-                "specialties": ["Modern architecture", "Traditional designs", "Eco-friendly construction"]
+                "description": "Custom homes, renovations, and residential complexes built to your specifications with modern amenities and energy-efficient designs",
+                "features": ["Custom Design", "Smart Home Integration", "Energy Efficient", "Premium Materials", "Vastu compliance", "Modern kitchen design"],
+                "project_types": ["Individual houses", "Apartment complexes", "Villas", "Townhouses", "Duplex homes", "Studio apartments"],
+                "specialties": ["Modern architecture", "Traditional designs", "Eco-friendly construction", "Smart home automation"],
+                "pricing": "₹1,800-4,000+ per sq ft depending on specifications",
+                "timeline": "Individual homes: 8-12 months, Apartments: 12-18 months",
+                "ai_responses": "For residential construction, ShRish Associates offers custom home building from ₹1,800-4,000+ per sq ft. Services include individual houses, apartments, villas with modern design, smart home integration, and Vastu compliance. 15+ years experience, ISO certified."
             },
             {
                 "id": "commercial",
                 "name": "Commercial Projects",
-                "description": "Office buildings, retail spaces, and industrial facilities with cutting-edge architecture",
-                "features": ["Modern Architecture", "Sustainable Materials", "Fast Delivery", "Tech Integration"],
-                "project_types": ["Office buildings", "Retail spaces", "Warehouses", "Industrial facilities"],
-                "specialties": ["Corporate offices", "Shopping complexes", "Manufacturing units"]
+                "description": "Office buildings, retail spaces, and industrial facilities with cutting-edge architecture and sustainable materials",
+                "features": ["Modern Architecture", "Sustainable Materials", "Fast Delivery", "Tech Integration", "HVAC systems", "Security systems"],
+                "project_types": ["Office buildings", "Retail spaces", "Warehouses", "Industrial facilities", "Shopping complexes", "Restaurants"],
+                "specialties": ["Corporate offices", "Shopping complexes", "Manufacturing units", "Tech parks"],
+                "pricing": "₹1,200-3,500 per sq ft based on project type",
+                "timeline": "6-24 months depending on project scale",
+                "ai_responses": "For commercial construction, ShRish Associates builds office buildings, retail spaces, warehouses from ₹1,200-3,500 per sq ft. Specializes in corporate offices, shopping complexes, tech integration, and sustainable materials. Fast delivery with modern architecture."
             },
             {
                 "id": "infrastructure",
-                "name": "Infrastructure Development",
-                "description": "Roads, bridges, utilities, and public works projects that serve and connect communities",
-                "features": ["Public Works", "Heavy Engineering", "Long-term Durability", "Government Projects"],
-                "project_types": ["Road construction", "Bridge building", "Utility installation", "Public facilities"],
-                "specialties": ["Government contracts", "Municipal projects", "Infrastructure upgrades"]
+                "name": "Infrastructure Development", 
+                "description": "Roads, bridges, utilities, and public works projects that serve and connect communities with heavy engineering expertise",
+                "features": ["Public Works", "Heavy Engineering", "Long-term Durability", "Government Projects", "Quality materials", "Project management"],
+                "project_types": ["Road construction", "Bridge building", "Utility installation", "Public facilities", "Drainage systems", "Water supply"],
+                "specialties": ["Government contracts", "Municipal projects", "Infrastructure upgrades", "Public utilities"],
+                "pricing": "Project-based quotation after site survey",
+                "timeline": "3-36 months based on project scope",
+                "ai_responses": "For infrastructure development, ShRish Associates handles roads, bridges, utilities, and public works. Experienced in government contracts, municipal projects, heavy engineering with focus on durability. Project-based pricing after site survey."
             },
             {
                 "id": "renovation",
                 "name": "Renovation & Restoration",
-                "description": "Transform existing spaces with modern amenities while preserving architectural heritage",
-                "features": ["Heritage preservation", "Modern upgrades", "Structural improvements", "Interior renovation"],
-                "project_types": ["Home renovations", "Office makeovers", "Heritage buildings", "Space optimization"],
-                "specialties": ["Historic building restoration", "Modern retrofitting", "Energy efficiency upgrades"]
+                "description": "Transform existing spaces with modern amenities while preserving architectural heritage and improving functionality",
+                "features": ["Heritage preservation", "Modern upgrades", "Structural improvements", "Interior renovation", "Space optimization", "Energy efficiency"],
+                "project_types": ["Home renovations", "Office makeovers", "Heritage buildings", "Space optimization", "Kitchen renovation", "Bathroom renovation"],
+                "specialties": ["Historic building restoration", "Modern retrofitting", "Energy efficiency upgrades", "Interior design"],
+                "pricing": "₹800-1,500 per sq ft for renovation work",
+                "timeline": "2-6 months depending on scope",
+                "ai_responses": "For renovation and restoration, ShRish Associates offers home renovations, office makeovers, heritage building restoration from ₹800-1,500 per sq ft. Specializes in modern upgrades while preserving architectural heritage, energy efficiency improvements."
             }
         ],
         "materials": [

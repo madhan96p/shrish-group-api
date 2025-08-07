@@ -2,7 +2,14 @@
 
 ## Overview
 
-ShRish Group API is a RESTful web service built with Flask that provides structured data about ShRish Group's business divisions - travel services (ShRish Travels) and construction services (ShRish Associates). The API is designed to serve data to AI agents, enable SEO optimization, and support third-party integrations. The application offers comprehensive endpoints for accessing company information, service details, pricing data, and location-based services across Chennai and Tamil Nadu, India.
+ShRish Group API is a comprehensive RESTful web service built with Flask that provides structured data about ShRish Group's business divisions - travel services (ShRish Travels) and construction services (ShRish Associates). The API is specifically designed for AI agents, SEO/AEO optimization, and third-party integrations. The application features advanced AI-optimized endpoints that provide intelligent responses to natural language queries about cab booking, construction services, and company information across Chennai and Tamil Nadu, India.
+
+## Recent Enhancements (August 2025)
+
+- **AI-Optimized Query System**: Added `/api/ai/query` endpoint that understands natural language queries like "I need a cab to airport" or "best engineer for home construction"
+- **Comprehensive Service Data**: Enhanced with detailed pricing, booking processes, AI keywords, and specific response templates
+- **Smart Response Generation**: AI endpoint provides context-rich answers tailored for different query intents (travel vs construction)
+- **Interactive Documentation**: Enhanced documentation with live API testing capabilities
 
 ## User Preferences
 

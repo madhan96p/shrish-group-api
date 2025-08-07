@@ -49,6 +49,7 @@ def rate_limit(max_requests=100, window=3600):
 
 # Import routes after app creation
 from api.routes import *
+from api.ai_endpoints import *
 
 @app.route('/')
 def index():
@@ -73,7 +74,11 @@ def not_found(error):
                 "/api/services/construction",
                 "/api/locations",
                 "/api/company",
-                "/api/contact"
+                "/api/contact",
+                "/api/pricing",
+                "/api/ai/query",
+                "/api/ai/suggestions",
+                "/api/health"
             ]
         }), 404
     return render_template('docs.html'), 404
