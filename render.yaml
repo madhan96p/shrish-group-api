@@ -7,4 +7,4 @@ services:
     healthCheckPath: /api/health
     envVars:
       - key: SESSION_SECRET
-        generateValue: true
+        generateValue: true 

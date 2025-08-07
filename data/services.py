@@ -11,7 +11,7 @@ def get_all_services():
         "established": "2010",
         "location": "Chennai, Tamil Nadu, India",
         "divisions": [
-            {
+            { 
                 "name": "ShRish Associates",
                 "type": "construction",
                 "description": "Premium construction services for homes, businesses, and civil projects across Tamil Nadu",

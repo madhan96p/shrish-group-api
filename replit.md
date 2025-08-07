@@ -10,7 +10,7 @@ ShRish Group API is a comprehensive RESTful web service built with Flask that pr
 - **Comprehensive Service Data**: Enhanced with detailed pricing, booking processes, AI keywords, and specific response templates
 - **Smart Response Generation**: AI endpoint provides context-rich answers tailored for different query intents (travel vs construction)
 - **Interactive Documentation**: Enhanced documentation with live API testing capabilities
-
+ 
 ## User Preferences
 
 Preferred communication style: Simple, everyday language.

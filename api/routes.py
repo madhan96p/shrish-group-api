@@ -8,7 +8,7 @@ from data.services import (
 
 @app.route('/api/services', methods=['GET'])
 @rate_limit()
-def api_services():
+def api_services(): 
     """Get all services overview"""
     try:
         services = get_all_services()

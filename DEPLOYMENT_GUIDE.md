@@ -13,7 +13,7 @@
 1. Go to [GitHub.com](https://github.com) and sign in (create account if needed)
 2. Click **"New repository"**
 3. Repository name: `shrish-group-api`
-4. Make it **Public** (required for free hosting)
+4. Make it **Public** (required for free hosting) 
 5. Click **"Create repository"**
 
 #### Step 3: Upload Code to GitHub

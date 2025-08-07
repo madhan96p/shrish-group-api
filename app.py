@@ -13,7 +13,7 @@ logging.basicConfig(level=logging.DEBUG)
 app = Flask(__name__)
 app.secret_key = os.environ.get("SESSION_SECRET", "fallback_secret_key_for_dev")
 app.wsgi_app = ProxyFix(app.wsgi_app, x_proto=1, x_host=1)
-
+ 
 # Simple rate limiting storage
 rate_limit_storage = {}
 

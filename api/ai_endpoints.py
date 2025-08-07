@@ -15,7 +15,7 @@ import re
 def ai_query_handler():
     """
     AI-optimized endpoint that provides comprehensive answers based on query intent
-    Supports natural language queries about ShRish Group services
+    Supports natural language queries about Shrish Group services
     """
     try:
         query = request.args.get('q', '').strip().lower()
@@ -81,7 +81,7 @@ def get_travel_ai_response(query):
     # Specific responses based on query content
     response = {
         "intent": "travel_services",
-        "service_type": "ShRish Travels",
+        "service_type": "Shrish Travels",
         "comprehensive_answer": "",
         "quick_booking": {
             "whatsapp": "+91 88824 51668",
@@ -93,7 +93,7 @@ def get_travel_ai_response(query):
     
     if 'airport' in query:
         response["comprehensive_answer"] = (
-            "For airport transfers, ShRish Travels provides 24/7 reliable service to Chennai (MAA), "
+            "For airport transfers, Shrish Travels provides 24/7 reliable service to Chennai (MAA), "
             "Coimbatore, Madurai, and Trichy airports. Flight tracking ensures timely pickup. "
             "Pricing: Chennai city to MAA airport ₹800-1200 with free 30-minute waiting. "
             "Book 4 hours in advance via WhatsApp +91 88824 51668. Meet & greet service available."
@@ -102,7 +102,7 @@ def get_travel_ai_response(query):
         
     elif any(word in query for word in ['outstation', 'bangalore', 'pondicherry', 'tirupati', 'kodaikanal', 'ooty']):
         response["comprehensive_answer"] = (
-            "For outstation trips, ShRish Travels offers comfortable rides to popular destinations: "
+            "For outstation trips, Shrish Travels offers comfortable rides to popular destinations: "
             "Pondicherry (3hrs), Bangalore (5hrs), Tirupati (3hrs), Kodaikanal (7hrs), Ooty (8hrs), "
             "Coimbatore (6hrs), Madurai (7hrs). Pricing at ₹15/km with experienced drivers. "
             "Multi-day packages available. Book 24 hours in advance."
@@ -111,7 +111,7 @@ def get_travel_ai_response(query):
         
     elif 'city' in query or 'tour' in query:
         response["comprehensive_answer"] = (
-            "For Chennai city tours, ShRish Travels offers AC cabs with professional drivers and "
+            "For Chennai city tours, Shrish Travels offers AC cabs with professional drivers and "
             "optional local guides. Popular tours include heritage sites (Fort St. George, Government Museum), "
             "temples (Kapaleeshwarar), beaches (Marina Beach), and shopping areas. "
             "Pricing: ₹12/km + waiting charges. Book 2 hours in advance."
@@ -120,14 +120,14 @@ def get_travel_ai_response(query):
         
     else:
         response["comprehensive_answer"] = (
-            "ShRish Travels offers comprehensive cab services in Chennai: city tours, airport transfers, "
+            "Shrish Travels offers comprehensive cab services in Chennai: city tours, airport transfers, "
             "outstation trips, and corporate travel. 24/7 availability with professional drivers, "
             "GPS tracking, and clean sanitized vehicles. Book via WhatsApp +91 88824 51668 or phone. "
             "Transparent pricing with no hidden charges."
         )
         response["services_available"] = travel_data["services"]
     
-    response["contact_details"] = contact_data["shrish_travels"]
+    response["contact_details"] = contact_data["Shrish_travels"]
     response["pricing_info"] = "Transparent pricing - City: ₹12/km, Airport: ₹800-1200, Outstation: ₹15/km"
     
     return response
@@ -139,7 +139,7 @@ def get_construction_ai_response(query):
     
     response = {
         "intent": "construction_services",
-        "service_type": "ShRish Associates",
+        "service_type": "Shrish Associates",
         "comprehensive_answer": "",
         "consultation": {
             "phone": "+91 91765 00207",
@@ -151,7 +151,7 @@ def get_construction_ai_response(query):
     
     if any(word in query for word in ['house', 'home', 'residential']):
         response["comprehensive_answer"] = (
-            "For residential construction, ShRish Associates offers custom home building from "
+            "For residential construction, Shrish Associates offers custom home building from "
             "₹1,800-4,000+ per sq ft. Services include individual houses, apartments, villas with "
             "modern design, smart home integration, and Vastu compliance. 15+ years experience, "
             "ISO 9001 certified. Timeline: 8-12 months for individual homes. Free consultation available."
@@ -160,7 +160,7 @@ def get_construction_ai_response(query):
         
     elif any(word in query for word in ['commercial', 'office', 'shop', 'warehouse']):
         response["comprehensive_answer"] = (
-            "For commercial construction, ShRish Associates builds office buildings, retail spaces, "
+            "For commercial construction, Shrish Associates builds office buildings, retail spaces, "
             "warehouses from ₹1,200-3,500 per sq ft. Specializes in corporate offices, shopping complexes, "
             "tech integration, and sustainable materials. Fast delivery with modern architecture. "
             "Timeline: 6-24 months depending on project scale."
@@ -169,7 +169,7 @@ def get_construction_ai_response(query):
         
     elif 'renovation' in query:
         response["comprehensive_answer"] = (
-            "For renovation and restoration, ShRish Associates offers home renovations, office makeovers, "
+            "For renovation and restoration, Shrish Associates offers home renovations, office makeovers, "
             "heritage building restoration from ₹800-1,500 per sq ft. Specializes in modern upgrades "
             "while preserving architectural heritage, energy efficiency improvements. Timeline: 2-6 months."
         )
@@ -177,7 +177,7 @@ def get_construction_ai_response(query):
         
     elif any(word in query for word in ['engineer', 'best engineer', 'contractor']):
         response["comprehensive_answer"] = (
-            "ShRish Associates has 15+ years of engineering excellence with ISO 9001 certification. "
+            "Shrish Associates has 15+ years of engineering excellence with ISO 9001 certification. "
             "Expert team handles residential, commercial, infrastructure, and renovation projects. "
             "Founded by Mr. Subramaniyan, now led by Mr. Saravanaperumal. 250+ projects completed "
             "with 98% client satisfaction. Free site consultation available."
@@ -186,14 +186,14 @@ def get_construction_ai_response(query):
         
     else:
         response["comprehensive_answer"] = (
-            "ShRish Associates provides comprehensive construction services: residential (₹1,800-4,000+ per sq ft), "
+            "Shrish Associates provides comprehensive construction services: residential (₹1,800-4,000+ per sq ft), "
             "commercial (₹1,200-3,500 per sq ft), infrastructure, and renovation (₹800-1,500 per sq ft). "
             "15+ years experience, ISO 9001 certified, 250+ projects completed. "
             "Free consultation: +91 91765 00207"
         )
         response["services_available"] = construction_data["services"]
     
-    response["contact_details"] = contact_data["shrish_associates"]
+    response["contact_details"] = contact_data["Shrish_associates"]
     response["credentials"] = "15+ years experience, ISO 9001 certified, 250+ projects, 98% satisfaction"
     
     return response
@@ -205,22 +205,22 @@ def get_general_ai_response(query):
     
     return {
         "intent": "general_inquiry",
-        "service_type": "ShRish Group",
+        "service_type": "Shrish Group",
         "comprehensive_answer": (
-            "ShRish Group is a Chennai-based family business with two divisions: ShRish Travels "
-            "(cab services, airport transfers, outstation trips) and ShRish Associates (construction, "
+            "Shrish Group is a Chennai-based family business with two divisions: Shrish Travels "
+            "(cab services, airport transfers, outstation trips) and Shrish Associates (construction, "
             "architecture, renovation). Founded in 2010 by Mr. Subramaniyan, now led by "
             "Mr. Saravanaperumal and Mr. Jeganraj Srinivasan. Serving Chennai and Tamil Nadu "
             "with 15+ years of excellence."
         ),
         "divisions": [
             {
-                "name": "ShRish Travels",
+                "name": "Shrish Travels",
                 "contact": "+91 88824 51668",
                 "services": "Cab booking, airport transfers, outstation trips"
             },
             {
-                "name": "ShRish Associates", 
+                "name": "Shrish Associates", 
                 "contact": "+91 91765 00207",
                 "services": "Construction, architecture, renovation"
             }
@@ -248,12 +248,12 @@ def ai_suggestions():
                 {
                     "action": "Book cab",
                     "contact": "WhatsApp +91 88824 51668",
-                    "service": "ShRish Travels"
+                    "service": "Shrish Travels"
                 },
                 {
                     "action": "Construction consultation",
                     "contact": "Call +91 91765 00207",
-                    "service": "ShRish Associates"
+                    "service": "Shrish Associates"
                 }
             ]
         }

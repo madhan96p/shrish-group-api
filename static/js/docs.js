@@ -8,7 +8,7 @@ function testEndpoint(endpoint) {
     
     // Show loading state
     showTestResult('Loading...', 'info');
-    
+     
     fetch(endpoint)
         .then(response => {
             if (!response.ok) {
