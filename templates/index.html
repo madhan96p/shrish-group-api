@@ -1,0 +1,260 @@
+{% extends "base.html" %}
+
+{% block title %}ShRish Group API - Travel & Construction Services{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="bg-primary text-white py-5">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-8">
+                <h1 class="display-4 fw-bold mb-3">ShRish Group API</h1>
+                <p class="lead mb-4">RESTful API providing structured data for ShRish Group's travel and construction services. Optimized for AI agents, SEO, and third-party integrations.</p>
+                <div class="d-flex gap-3 flex-wrap">
+                    <a href="/docs" class="btn btn-light btn-lg">
+                        <i data-feather="book" class="me-2"></i>
+                        View Documentation
+                    </a>
+                    <a href="/api/services" class="btn btn-outline-light btn-lg" target="_blank">
+                        <i data-feather="play" class="me-2"></i>
+                        Try API
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-4 text-center">
+                <div class="bg-light bg-opacity-10 rounded-3 p-4">
+                    <i data-feather="server" style="width: 64px; height: 64px;"></i>
+                    <h5 class="mt-3">RESTful Architecture</h5>
+                    <p class="mb-0">Clean, consistent JSON responses</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Quick Stats -->
+<section class="py-5 bg-secondary bg-opacity-10">
+    <div class="container">
+        <div class="row text-center">
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="card border-0 bg-transparent">
+                    <div class="card-body">
+                        <i data-feather="layers" class="text-primary mb-3" style="width: 48px; height: 48px;"></i>
+                        <h3 class="h2 fw-bold">6+</h3>
+                        <p class="text-muted">API Endpoints</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="card border-0 bg-transparent">
+                    <div class="card-body">
+                        <i data-feather="truck" class="text-success mb-3" style="width: 48px; height: 48px;"></i>
+                        <h3 class="h2 fw-bold">4</h3>
+                        <p class="text-muted">Travel Services</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="card border-0 bg-transparent">
+                    <div class="card-body">
+                        <i data-feather="home" class="text-warning mb-3" style="width: 48px; height: 48px;"></i>
+                        <h3 class="h2 fw-bold">4</h3>
+                        <p class="text-muted">Construction Types</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="card border-0 bg-transparent">
+                    <div class="card-body">
+                        <i data-feather="map-pin" class="text-info mb-3" style="width: 48px; height: 48px;"></i>
+                        <h3 class="h2 fw-bold">15+</h3>
+                        <p class="text-muted">Service Locations</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Available Endpoints -->
+<section class="py-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center mb-5">
+                <h2 class="h1 fw-bold mb-3">Available API Endpoints</h2>
+                <p class="lead text-muted">Comprehensive data access for travel and construction services</p>
+            </div>
+        </div>
+        
+        <div class="row">
+            <div class="col-lg-6 mb-4">
+                <div class="card h-100 border-primary">
+                    <div class="card-header bg-primary text-white">
+                        <h5 class="mb-0">
+                            <i data-feather="list" class="me-2"></i>
+                            Services Overview
+                        </h5>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-text">Get comprehensive overview of all ShRish Group services and divisions.</p>
+                        <div class="bg-dark rounded p-3 mb-3">
+                            <code class="text-light">GET /api/services</code>
+                        </div>
+                        <a href="/api/services" class="btn btn-primary" target="_blank">
+                            Try Now <i data-feather="external-link" class="ms-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-6 mb-4">
+                <div class="card h-100 border-success">
+                    <div class="card-header bg-success text-white">
+                        <h5 class="mb-0">
+                            <i data-feather="truck" class="me-2"></i>
+                            Travel Services
+                        </h5>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-text">Detailed information about cab services, routes, and travel packages.</p>
+                        <div class="bg-dark rounded p-3 mb-3">
+                            <code class="text-light">GET /api/services/travel</code>
+                        </div>
+                        <a href="/api/services/travel" class="btn btn-success" target="_blank">
+                            Try Now <i data-feather="external-link" class="ms-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-6 mb-4">
+                <div class="card h-100 border-warning">
+                    <div class="card-header bg-warning text-dark">
+                        <h5 class="mb-0">
+                            <i data-feather="home" class="me-2"></i>
+                            Construction Services
+                        </h5>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-text">Construction projects, materials, and architectural services data.</p>
+                        <div class="bg-dark rounded p-3 mb-3">
+                            <code class="text-light">GET /api/services/construction</code>
+                        </div>
+                        <a href="/api/services/construction" class="btn btn-warning" target="_blank">
+                            Try Now <i data-feather="external-link" class="ms-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-6 mb-4">
+                <div class="card h-100 border-info">
+                    <div class="card-header bg-info text-white">
+                        <h5 class="mb-0">
+                            <i data-feather="map-pin" class="me-2"></i>
+                            Location Data
+                        </h5>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-text">Service areas, coverage zones, and geographic information.</p>
+                        <div class="bg-dark rounded p-3 mb-3">
+                            <code class="text-light">GET /api/locations</code>
+                        </div>
+                        <a href="/api/locations" class="btn btn-info" target="_blank">
+                            Try Now <i data-feather="external-link" class="ms-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features -->
+<section class="py-5 bg-secondary bg-opacity-10">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center mb-5">
+                <h2 class="h1 fw-bold mb-3">API Features</h2>
+                <p class="lead text-muted">Built for developers, optimized for AI agents</p>
+            </div>
+        </div>
+        
+        <div class="row">
+            <div class="col-lg-4 mb-4">
+                <div class="text-center">
+                    <div class="bg-primary rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 80px; height: 80px;">
+                        <i data-feather="zap" class="text-white" style="width: 32px; height: 32px;"></i>
+                    </div>
+                    <h5 class="fw-bold">Fast & Reliable</h5>
+                    <p class="text-muted">Consistent response times with built-in rate limiting and error handling.</p>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <div class="text-center">
+                    <div class="bg-success rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 80px; height: 80px;">
+                        <i data-feather="shield" class="text-white" style="width: 32px; height: 32px;"></i>
+                    </div>
+                    <h5 class="fw-bold">Secure</h5>
+                    <p class="text-muted">Rate limiting, input validation, and secure data handling practices.</p>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <div class="text-center">
+                    <div class="bg-info rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 80px; height: 80px;">
+                        <i data-feather="code" class="text-white" style="width: 32px; height: 32px;"></i>
+                    </div>
+                    <h5 class="fw-bold">Developer Friendly</h5>
+                    <p class="text-muted">RESTful design with clear documentation and consistent JSON responses.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Quick Example -->
+<section class="py-5">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <h2 class="h1 fw-bold mb-3">Quick Example</h2>
+                <p class="lead text-muted mb-4">Get started with a simple API call to retrieve all services data.</p>
+                <div class="d-flex gap-3">
+                    <a href="/docs" class="btn btn-primary">
+                        Full Documentation
+                    </a>
+                    <a href="/api/health" class="btn btn-outline-secondary" target="_blank">
+                        Test Health Check
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="bg-dark rounded-3 p-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <span class="badge bg-success me-2">GET</span>
+                        <code class="text-light">/api/services</code>
+                    </div>
+                    <pre class="text-light mb-0"><code>{
+  "status": "success",
+  "data": {
+    "company": "ShRish Group",
+    "divisions": [
+      {
+        "name": "ShRish Associates",
+        "type": "construction"
+      },
+      {
+        "name": "ShRish Travels", 
+        "type": "travel"
+      }
+    ]
+  }
+}</code></pre>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
